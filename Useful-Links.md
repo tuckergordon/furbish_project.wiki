@@ -1,1 +1,3 @@
 http://codepen.io/anon/pen/NGJJeB
+
+http://stackoverflow.com/questions/22872147/save-or-display-long-string-in-javascript
