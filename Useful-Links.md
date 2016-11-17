@@ -1,3 +1,5 @@
-http://codepen.io/anon/pen/NGJJeB
+* http://codepen.io/anon/pen/NGJJeB
 
-http://stackoverflow.com/questions/22872147/save-or-display-long-string-in-javascript
+* http://stackoverflow.com/questions/22872147/save-or-display-long-string-in-javascript
+
+* http://www.jsoneditoronline.org/
