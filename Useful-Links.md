@@ -7,3 +7,5 @@
 * http://listjs.com/
 
 * http://techslides.com/demos/d3/us/me.html
+
+*Converting GeoJSON data: http://shancarter.github.io/distillery/
